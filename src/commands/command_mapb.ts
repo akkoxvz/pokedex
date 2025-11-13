@@ -1,4 +1,4 @@
-import { State } from "./state";
+import { State } from "../states/state.js";
 
 export async function commandMapb(state: State) {
     const { pokeAPI, prevLocationURL } = state

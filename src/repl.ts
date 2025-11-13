@@ -1,6 +1,4 @@
-import { createInterface } from "readline"
-import { stdin, stdout } from "process"
-import { State } from "./state.js"
+import { State } from "./states/state.js"
 
 export function cleanInput(input: string): string[] {
     return input

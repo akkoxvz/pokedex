@@ -1,4 +1,4 @@
-import { State } from "./state.js";
+import { State } from "../states/state.js";
 
 export async function commandMap(state: State) {
     const { pokeAPI, nextLocationURL } = state

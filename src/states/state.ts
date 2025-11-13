@@ -1,7 +1,8 @@
 import { stdin, stdout } from "process";
 import { createInterface, type Interface } from "readline"
-import { getCommands } from "./commands.js";
-import { PokeAPI, Pokemon } from "./pokeapi.js";
+
+import { getCommands } from "../commands/commands.js";
+import { PokeAPI, Pokemon } from "../apis/pokeapi.js";
 
 export type State = {
     commands: Record<string, CLICommand>;
